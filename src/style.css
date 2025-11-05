@@ -1,0 +1,13 @@
+/* style.css (Global) */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif; /* Ganti dengan font yang digunakan di Figma */
+    /* Warna background utama diatur oleh body, disesuaikan per kategori jika perlu */
+}
+
+/* Mengatur background based on category for full-page effect (jika App.vue hanya menampilkan satu Card) */
+/* Karena tidak ada kategori di sini, Anda harus menambahkan class ke body di App.vue
+   atau menggunakan cara body-level yang lebih rumit.
+   Untuk saat ini, kita akan fokus pada style di dalam ProductCard.vue.
+*/
