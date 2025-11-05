@@ -1,6 +1,21 @@
-# vue-project
+# 🛍️ E-commerce Product Card Core Component
 
-This template should help get you started developing with Vue 3 in Vite.
+Sebuah komponen inti Vue.js (`ProductCard.vue`) yang dirancang untuk menampilkan detail produk dengan implementasi *state management* sederhana (loading/unavailable) dan desain yang dinamis berdasarkan kategori.
+
+Proyek ini telah menerapkan desain final yang meliputi pemisahan elemen, penyesuaian warna, dan penanganan UX untuk produk yang tidak tersedia.
+
+---
+## ✨ Fitur Utama yang Telah Diterapkan
+
+* **Tampilan Dinamis Berdasarkan Kategori:** Komponen secara otomatis menyesuaikan warna tema (tombol, bintang rating, garis pemisah) berdasarkan kategori produk:
+    * **Men's Clothing:** Tema Biru Navy (`#002D62`)
+    * **Women's Clothing:** Tema Ungu Tua (`#720060`)
+* **Struktur Detail Rapi:** Kategori dan Rating ditampilkan sejajar di baris yang sama, dengan rating berada di **sebelah kanan** kategori.
+* **Pemisahan Konten Jelas:** Deskripsi produk dipisahkan dari elemen di atas (rating) dan di bawah (harga) menggunakan dua **garis horizontal (`<hr>`)** yang mengikuti warna tema.
+* **Loading State (Skeleton Loader):** Menampilkan *skeleton loader* saat data produk sedang diambil (fetching).
+* **Unavailable Product Handling:** Menampilkan kartu khusus dengan ikon sedih dan tombol "Next product" jika produk tidak ditemukan atau tidak sesuai kategori.
+
+---
 
 ## Recommended IDE Setup
 
@@ -36,3 +51,4 @@ npm run dev
 ```sh
 npm run build
 ```
+Aplikasi akan berjalan di http://localhost:5173.
